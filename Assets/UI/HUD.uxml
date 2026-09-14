@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="HUD.uss" />
+    <ui:VisualElement name="screen" class="screen">
+        <ui:Label name="score" text="SCORE  000" class="score" />
+        <ui:Label name="message" text="PRESS ANY KEY TO START" class="message" />
+        <ui:Label text="W = flap   •   A / D = steer" class="controls" />
+    </ui:VisualElement>
+</ui:UXML>
