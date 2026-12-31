@@ -10,7 +10,6 @@ public sealed class GameManager : MonoBehaviour
     [SerializeField] UIDocument hud;
     [SerializeField] BirdController bird;
     [SerializeField] ObstacleSpawner spawner;
-    [SerializeField] AudioSource musicSource;
     [SerializeField] AudioSource effectsSource;
     [SerializeField] AudioClip pointClip;
     [SerializeField] AudioClip collisionClip;
@@ -29,7 +28,6 @@ public sealed class GameManager : MonoBehaviour
         scoreLabel = root.Q<Label>("score");
         messageLabel = root.Q<Label>("message");
         UpdateHud("PRESS ANY KEY TO START");
-        if (musicSource != null) musicSource.Play();
     }
 
     public void BeginPlay()
